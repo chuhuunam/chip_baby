@@ -1,0 +1,26 @@
+# ChipBaby
+
+Web app học cho bé 2–3 tuổi. TypeScript + React + Vite, PWA chạy offline, xoay ngang, khung 16:9 cố định co giãn.
+
+## Chạy
+```
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # ra thư mục dist/
+```
+Mở nhanh một màn hình để thử: `#list/know`, `#mode/1`, `#game/<id>/<learn|practice|play>`, `#gate`, `#settings`.
+
+## Cấu trúc
+- `src/data/games.ts` danh sách 18 trò, 3 khu vực, chế độ chơi
+- `src/lib/settings.ts` cài đặt (localStorage), `voice.ts` giọng đọc (mp3 trước, Web Speech dự phòng), `sfx.ts` âm hiệu ứng
+- `src/screens/` Trang chủ, Danh sách, Chọn chế độ, Cổng phụ huynh, Cài đặt, GameHost (chỗ gắn các trò)
+- `public/art/` ảnh từ bản thiết kế; `public/audio/<vi|en>/<key>.mp3` giọng mp3 tạo sẵn (chưa có thì dùng Web Speech)
+
+## Deploy Cloudflare Pages
+Build command `npm run build`, output directory `dist`.
+
+## Các kiểu chơi dùng chung (mốc 2)
+- `components/Quiz.tsx` hỏi đáp chọn 2–4 đáp án, không trừ điểm, độ khó tự điều chỉnh (`lib/progress.ts`)
+- `components/Explorer.tsx` chạm từng hình để nghe tên, chạm hết thì hoàn thành
+- `components/GameFrame.tsx`, `Done.tsx`, `lib/fx.ts` (hiệu ứng sao)
+- `games/*.tsx` 18 trò dùng các kiểu trên (catalog.tsx lo màu sắc, hình khối, động vật, trái cây, phương tiện, đồ dùng, cảm xúc)
