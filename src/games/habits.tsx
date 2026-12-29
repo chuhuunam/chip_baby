@@ -9,8 +9,8 @@ import { speak, type Line } from '../lib/voice';
 import { finished, record } from '../lib/progress';
 import { praise, TRY_AGAIN } from '../lib/words';
 
-interface Step extends Line { emoji: string }
-const ROUTINES: { key: string; vi: string; en: string; steps: Step[] }[] = [
+interface Step extends Line { key: string; emoji: string }
+export const ROUTINES: { key: string; vi: string; en: string; steps: Step[] }[] = [
   { key: 'wash', vi: 'Rửa tay', en: 'Wash hands', steps: [
     { key: 'wash1', vi: 'Làm ướt tay', en: 'Wet your hands', emoji: '🚿' }, { key: 'wash2', vi: 'Xoa xà phòng', en: 'Rub with soap', emoji: '🧼' }, { key: 'wash3', vi: 'Lau khô tay', en: 'Dry your hands', emoji: '🧻' }] },
   { key: 'teeth', vi: 'Đánh răng', en: 'Brush teeth', steps: [

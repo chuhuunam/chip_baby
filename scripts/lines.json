@@ -1,0 +1,1090 @@
+[
+ {
+  "vi": "Chào con! Con muốn chơi gì nào?",
+  "en": "Hello! What shall we play?"
+ },
+ {
+  "vi": "Trò này sắp có nhé!",
+  "en": "This game is coming soon!"
+ },
+ {
+  "vi": "Giỏi quá!",
+  "en": "Great job!"
+ },
+ {
+  "vi": "Tuyệt vời!",
+  "en": "Wonderful!"
+ },
+ {
+  "vi": "Con giỏi lắm!",
+  "en": "Well done!"
+ },
+ {
+  "vi": "Hay quá!",
+  "en": "Awesome!"
+ },
+ {
+  "vi": "Con thử lại nhé!",
+  "en": "Try again!"
+ },
+ {
+  "vi": "Con giỏi quá! Chơi tiếp nhé?",
+  "en": "Great job! Play again?"
+ },
+ {
+  "vi": "Bé làm quen",
+  "en": "Let's learn"
+ },
+ {
+  "vi": "Bé khám phá",
+  "en": "Let's explore"
+ },
+ {
+  "vi": "Bé tư duy",
+  "en": "Let's think"
+ },
+ {
+  "vi": "Học",
+  "en": "Learn"
+ },
+ {
+  "vi": "Luyện tập",
+  "en": "Practice"
+ },
+ {
+  "vi": "Khám phá",
+  "en": "Explore"
+ },
+ {
+  "vi": "Nhận biết màu sắc",
+  "en": "Colors"
+ },
+ {
+  "vi": "Màu sắc",
+  "en": "Colors"
+ },
+ {
+  "vi": "Nhận biết hình khối",
+  "en": "Shapes"
+ },
+ {
+  "vi": "Hình khối",
+  "en": "Shapes"
+ },
+ {
+  "vi": "Thế giới động vật",
+  "en": "Animals"
+ },
+ {
+  "vi": "Động vật",
+  "en": "Animals"
+ },
+ {
+  "vi": "Trái cây và rau củ",
+  "en": "Fruits & veggies"
+ },
+ {
+  "vi": "Trái cây & Rau củ",
+  "en": "Fruits & Veggies"
+ },
+ {
+  "vi": "Bé tập đếm số",
+  "en": "Counting"
+ },
+ {
+  "vi": "Đếm số",
+  "en": "Counting"
+ },
+ {
+  "vi": "Khám phá cơ thể bé",
+  "en": "My body"
+ },
+ {
+  "vi": "Bộ phận cơ thể",
+  "en": "My body"
+ },
+ {
+  "vi": "Phương tiện giao thông",
+  "en": "Vehicles"
+ },
+ {
+  "vi": "Phương tiện",
+  "en": "Vehicles"
+ },
+ {
+  "vi": "Đồ dùng quen thuộc",
+  "en": "Everyday things"
+ },
+ {
+  "vi": "Bong bóng kỳ diệu",
+  "en": "Magic bubbles"
+ },
+ {
+  "vi": "Bong bóng",
+  "en": "Bubbles"
+ },
+ {
+  "vi": "Bé tập tô màu",
+  "en": "Coloring"
+ },
+ {
+  "vi": "Tô màu",
+  "en": "Coloring"
+ },
+ {
+  "vi": "Thời tiết và ngày đêm",
+  "en": "Weather & day night"
+ },
+ {
+  "vi": "Thời tiết",
+  "en": "Weather"
+ },
+ {
+  "vi": "Thế giới cảm xúc",
+  "en": "Feelings"
+ },
+ {
+  "vi": "Cảm xúc",
+  "en": "Feelings"
+ },
+ {
+  "vi": "Âm nhạc vui nhộn",
+  "en": "Fun music"
+ },
+ {
+  "vi": "Âm nhạc",
+  "en": "Music"
+ },
+ {
+  "vi": "Bé tập làm việc tốt",
+  "en": "Good habits"
+ },
+ {
+  "vi": "Việc hằng ngày",
+  "en": "Good habits"
+ },
+ {
+  "vi": "Tìm hai hình giống nhau",
+  "en": "Find the pair"
+ },
+ {
+  "vi": "Ghép đôi",
+  "en": "Find the pair"
+ },
+ {
+  "vi": "Bé học so sánh",
+  "en": "Compare"
+ },
+ {
+  "vi": "So sánh",
+  "en": "Compare"
+ },
+ {
+  "vi": "Vị trí của đồ vật",
+  "en": "Where is it?"
+ },
+ {
+  "vi": "Vị trí",
+  "en": "Where is it?"
+ },
+ {
+  "vi": "Khám phá hình ghép",
+  "en": "Puzzles"
+ },
+ {
+  "vi": "Hình ghép",
+  "en": "Puzzles"
+ },
+ {
+  "vi": "Chạm để học màu sắc",
+  "en": "Tap to learn colors"
+ },
+ {
+  "vi": "màu đỏ",
+  "en": "red"
+ },
+ {
+  "vi": "Đâu là màu đỏ?",
+  "en": "Which one is red?"
+ },
+ {
+  "vi": "màu vàng",
+  "en": "yellow"
+ },
+ {
+  "vi": "Đâu là màu vàng?",
+  "en": "Which one is yellow?"
+ },
+ {
+  "vi": "màu xanh dương",
+  "en": "blue"
+ },
+ {
+  "vi": "Đâu là màu xanh dương?",
+  "en": "Which one is blue?"
+ },
+ {
+  "vi": "màu xanh lá",
+  "en": "green"
+ },
+ {
+  "vi": "Đâu là màu xanh lá?",
+  "en": "Which one is green?"
+ },
+ {
+  "vi": "màu cam",
+  "en": "orange"
+ },
+ {
+  "vi": "Đâu là màu cam?",
+  "en": "Which one is orange?"
+ },
+ {
+  "vi": "màu tím",
+  "en": "purple"
+ },
+ {
+  "vi": "Đâu là màu tím?",
+  "en": "Which one is purple?"
+ },
+ {
+  "vi": "màu hồng",
+  "en": "pink"
+ },
+ {
+  "vi": "Đâu là màu hồng?",
+  "en": "Which one is pink?"
+ },
+ {
+  "vi": "màu trắng",
+  "en": "white"
+ },
+ {
+  "vi": "Đâu là màu trắng?",
+  "en": "Which one is white?"
+ },
+ {
+  "vi": "Chạm để học hình khối",
+  "en": "Tap to learn shapes"
+ },
+ {
+  "vi": "tròn",
+  "en": "circle"
+ },
+ {
+  "vi": "Đâu là hình tròn?",
+  "en": "Where is the circle?"
+ },
+ {
+  "vi": "vuông",
+  "en": "square"
+ },
+ {
+  "vi": "Đâu là hình vuông?",
+  "en": "Where is the square?"
+ },
+ {
+  "vi": "tam giác",
+  "en": "triangle"
+ },
+ {
+  "vi": "Đâu là hình tam giác?",
+  "en": "Where is the triangle?"
+ },
+ {
+  "vi": "chữ nhật",
+  "en": "rectangle"
+ },
+ {
+  "vi": "Đâu là hình chữ nhật?",
+  "en": "Where is the rectangle?"
+ },
+ {
+  "vi": "ngôi sao",
+  "en": "star"
+ },
+ {
+  "vi": "Đâu là hình ngôi sao?",
+  "en": "Where is the star?"
+ },
+ {
+  "vi": "trái tim",
+  "en": "heart"
+ },
+ {
+  "vi": "Đâu là hình trái tim?",
+  "en": "Where is the heart?"
+ },
+ {
+  "vi": "Chạm để gặp các con vật",
+  "en": "Tap to meet the animals"
+ },
+ {
+  "vi": "chó",
+  "en": "dog"
+ },
+ {
+  "vi": "Đâu là con chó?",
+  "en": "Where is the dog?"
+ },
+ {
+  "vi": "mèo",
+  "en": "cat"
+ },
+ {
+  "vi": "Đâu là con mèo?",
+  "en": "Where is the cat?"
+ },
+ {
+  "vi": "gà",
+  "en": "chicken"
+ },
+ {
+  "vi": "Đâu là con gà?",
+  "en": "Where is the chicken?"
+ },
+ {
+  "vi": "vịt",
+  "en": "duck"
+ },
+ {
+  "vi": "Đâu là con vịt?",
+  "en": "Where is the duck?"
+ },
+ {
+  "vi": "bò",
+  "en": "cow"
+ },
+ {
+  "vi": "Đâu là con bò?",
+  "en": "Where is the cow?"
+ },
+ {
+  "vi": "lợn",
+  "en": "pig"
+ },
+ {
+  "vi": "Đâu là con lợn?",
+  "en": "Where is the pig?"
+ },
+ {
+  "vi": "voi",
+  "en": "elephant"
+ },
+ {
+  "vi": "Đâu là con voi?",
+  "en": "Where is the elephant?"
+ },
+ {
+  "vi": "sư tử",
+  "en": "lion"
+ },
+ {
+  "vi": "Đâu là con sư tử?",
+  "en": "Where is the lion?"
+ },
+ {
+  "vi": "ếch",
+  "en": "frog"
+ },
+ {
+  "vi": "Đâu là con ếch?",
+  "en": "Where is the frog?"
+ },
+ {
+  "vi": "cá",
+  "en": "fish"
+ },
+ {
+  "vi": "Đâu là con cá?",
+  "en": "Where is the fish?"
+ },
+ {
+  "vi": "Chạm để học trái cây và rau củ",
+  "en": "Tap to learn fruits and veggies"
+ },
+ {
+  "vi": "quả táo",
+  "en": "apple"
+ },
+ {
+  "vi": "Đâu là quả táo?",
+  "en": "Where is the apple?"
+ },
+ {
+  "vi": "quả chuối",
+  "en": "banana"
+ },
+ {
+  "vi": "Đâu là quả chuối?",
+  "en": "Where is the banana?"
+ },
+ {
+  "vi": "quả cam",
+  "en": "orange"
+ },
+ {
+  "vi": "Đâu là quả cam?",
+  "en": "Where is the orange?"
+ },
+ {
+  "vi": "chùm nho",
+  "en": "grapes"
+ },
+ {
+  "vi": "Đâu là chùm nho?",
+  "en": "Where is the grapes?"
+ },
+ {
+  "vi": "quả dưa hấu",
+  "en": "watermelon"
+ },
+ {
+  "vi": "Đâu là quả dưa hấu?",
+  "en": "Where is the watermelon?"
+ },
+ {
+  "vi": "quả dâu",
+  "en": "strawberry"
+ },
+ {
+  "vi": "Đâu là quả dâu?",
+  "en": "Where is the strawberry?"
+ },
+ {
+  "vi": "củ cà rốt",
+  "en": "carrot"
+ },
+ {
+  "vi": "Đâu là củ cà rốt?",
+  "en": "Where is the carrot?"
+ },
+ {
+  "vi": "quả cà chua",
+  "en": "tomato"
+ },
+ {
+  "vi": "Đâu là quả cà chua?",
+  "en": "Where is the tomato?"
+ },
+ {
+  "vi": "Chạm để học phương tiện",
+  "en": "Tap to learn vehicles"
+ },
+ {
+  "vi": "xe ô tô",
+  "en": "car"
+ },
+ {
+  "vi": "Đâu là xe ô tô?",
+  "en": "Where is the car?"
+ },
+ {
+  "vi": "máy bay",
+  "en": "plane"
+ },
+ {
+  "vi": "Đâu là máy bay?",
+  "en": "Where is the plane?"
+ },
+ {
+  "vi": "tàu hỏa",
+  "en": "train"
+ },
+ {
+  "vi": "Đâu là tàu hỏa?",
+  "en": "Where is the train?"
+ },
+ {
+  "vi": "xe buýt",
+  "en": "bus"
+ },
+ {
+  "vi": "Đâu là xe buýt?",
+  "en": "Where is the bus?"
+ },
+ {
+  "vi": "con thuyền",
+  "en": "boat"
+ },
+ {
+  "vi": "Đâu là con thuyền?",
+  "en": "Where is the boat?"
+ },
+ {
+  "vi": "xe đạp",
+  "en": "bike"
+ },
+ {
+  "vi": "Đâu là xe đạp?",
+  "en": "Where is the bike?"
+ },
+ {
+  "vi": "xe cứu hỏa",
+  "en": "fire truck"
+ },
+ {
+  "vi": "Đâu là xe cứu hỏa?",
+  "en": "Where is the fire truck?"
+ },
+ {
+  "vi": "xe cứu thương",
+  "en": "ambulance"
+ },
+ {
+  "vi": "Đâu là xe cứu thương?",
+  "en": "Where is the ambulance?"
+ },
+ {
+  "vi": "Chạm để học đồ dùng",
+  "en": "Tap to learn everyday things"
+ },
+ {
+  "vi": "bàn chải đánh răng",
+  "en": "toothbrush"
+ },
+ {
+  "vi": "Đâu là bàn chải đánh răng?",
+  "en": "Where is the toothbrush?"
+ },
+ {
+  "vi": "cái cốc",
+  "en": "cup"
+ },
+ {
+  "vi": "Đâu là cái cốc?",
+  "en": "Where is the cup?"
+ },
+ {
+  "vi": "đôi giày",
+  "en": "shoes"
+ },
+ {
+  "vi": "Đâu là đôi giày?",
+  "en": "Where is the shoes?"
+ },
+ {
+  "vi": "cái mũ",
+  "en": "hat"
+ },
+ {
+  "vi": "Đâu là cái mũ?",
+  "en": "Where is the hat?"
+ },
+ {
+  "vi": "quả bóng",
+  "en": "ball"
+ },
+ {
+  "vi": "Đâu là quả bóng?",
+  "en": "Where is the ball?"
+ },
+ {
+  "vi": "quyển sách",
+  "en": "book"
+ },
+ {
+  "vi": "Đâu là quyển sách?",
+  "en": "Where is the book?"
+ },
+ {
+  "vi": "cái ghế",
+  "en": "chair"
+ },
+ {
+  "vi": "Đâu là cái ghế?",
+  "en": "Where is the chair?"
+ },
+ {
+  "vi": "cái giường",
+  "en": "bed"
+ },
+ {
+  "vi": "Đâu là cái giường?",
+  "en": "Where is the bed?"
+ },
+ {
+  "vi": "cái thìa",
+  "en": "spoon"
+ },
+ {
+  "vi": "Đâu là cái thìa?",
+  "en": "Where is the spoon?"
+ },
+ {
+  "vi": "Chạm vào khuôn mặt nhé",
+  "en": "Tap a face"
+ },
+ {
+  "vi": "vui",
+  "en": "happy"
+ },
+ {
+  "vi": "Ai đang vui?",
+  "en": "Who is feeling happy?"
+ },
+ {
+  "vi": "buồn",
+  "en": "sad"
+ },
+ {
+  "vi": "Ai đang buồn?",
+  "en": "Who is feeling sad?"
+ },
+ {
+  "vi": "giận",
+  "en": "angry"
+ },
+ {
+  "vi": "Ai đang giận?",
+  "en": "Who is feeling angry?"
+ },
+ {
+  "vi": "ngạc nhiên",
+  "en": "surprised"
+ },
+ {
+  "vi": "Ai đang ngạc nhiên?",
+  "en": "Who is feeling surprised?"
+ },
+ {
+  "vi": "buồn ngủ",
+  "en": "sleepy"
+ },
+ {
+  "vi": "Ai đang buồn ngủ?",
+  "en": "Who is feeling sleepy?"
+ },
+ {
+  "vi": "sợ",
+  "en": "scared"
+ },
+ {
+  "vi": "Ai đang sợ?",
+  "en": "Who is feeling scared?"
+ },
+ {
+  "vi": "không",
+  "en": "zero"
+ },
+ {
+  "vi": "một",
+  "en": "one"
+ },
+ {
+  "vi": "hai",
+  "en": "two"
+ },
+ {
+  "vi": "ba",
+  "en": "three"
+ },
+ {
+  "vi": "bốn",
+  "en": "four"
+ },
+ {
+  "vi": "năm",
+  "en": "five"
+ },
+ {
+  "vi": "sáu",
+  "en": "six"
+ },
+ {
+  "vi": "bảy",
+  "en": "seven"
+ },
+ {
+  "vi": "tám",
+  "en": "eight"
+ },
+ {
+  "vi": "chín",
+  "en": "nine"
+ },
+ {
+  "vi": "mười",
+  "en": "ten"
+ },
+ {
+  "vi": "mười một",
+  "en": "eleven"
+ },
+ {
+  "vi": "mười hai",
+  "en": "twelve"
+ },
+ {
+  "vi": "mười ba",
+  "en": "thirteen"
+ },
+ {
+  "vi": "mười bốn",
+  "en": "fourteen"
+ },
+ {
+  "vi": "mười lăm",
+  "en": "fifteen"
+ },
+ {
+  "vi": "mười sáu",
+  "en": "sixteen"
+ },
+ {
+  "vi": "mười bảy",
+  "en": "seventeen"
+ },
+ {
+  "vi": "mười tám",
+  "en": "eighteen"
+ },
+ {
+  "vi": "mười chín",
+  "en": "nineteen"
+ },
+ {
+  "vi": "hai mươi",
+  "en": "twenty"
+ },
+ {
+  "vi": "Có 1 vật. 1!",
+  "en": "That is 1!"
+ },
+ {
+  "vi": "Có 2 vật. 2!",
+  "en": "That is 2!"
+ },
+ {
+  "vi": "Có 3 vật. 3!",
+  "en": "That is 3!"
+ },
+ {
+  "vi": "Có 4 vật. 4!",
+  "en": "That is 4!"
+ },
+ {
+  "vi": "Có 5 vật. 5!",
+  "en": "That is 5!"
+ },
+ {
+  "vi": "Có 6 vật. 6!",
+  "en": "That is 6!"
+ },
+ {
+  "vi": "Có 7 vật. 7!",
+  "en": "That is 7!"
+ },
+ {
+  "vi": "Có 8 vật. 8!",
+  "en": "That is 8!"
+ },
+ {
+  "vi": "Có 9 vật. 9!",
+  "en": "That is 9!"
+ },
+ {
+  "vi": "Có 10 vật. 10!",
+  "en": "That is 10!"
+ },
+ {
+  "vi": "Có 11 vật. 11!",
+  "en": "That is 11!"
+ },
+ {
+  "vi": "Có 12 vật. 12!",
+  "en": "That is 12!"
+ },
+ {
+  "vi": "Có 13 vật. 13!",
+  "en": "That is 13!"
+ },
+ {
+  "vi": "Có 14 vật. 14!",
+  "en": "That is 14!"
+ },
+ {
+  "vi": "Có 15 vật. 15!",
+  "en": "That is 15!"
+ },
+ {
+  "vi": "Có 16 vật. 16!",
+  "en": "That is 16!"
+ },
+ {
+  "vi": "Có 17 vật. 17!",
+  "en": "That is 17!"
+ },
+ {
+  "vi": "Có 18 vật. 18!",
+  "en": "That is 18!"
+ },
+ {
+  "vi": "Có 19 vật. 19!",
+  "en": "That is 19!"
+ },
+ {
+  "vi": "Có 20 vật. 20!",
+  "en": "That is 20!"
+ },
+ {
+  "vi": "Có bao nhiêu vật nhỉ?",
+  "en": "How many are there?"
+ },
+ {
+  "vi": "đôi mắt",
+  "en": "eyes"
+ },
+ {
+  "vi": "Đôi mắt của bé đâu nhỉ?",
+  "en": "Where are the eyes?"
+ },
+ {
+  "vi": "cái mũi",
+  "en": "nose"
+ },
+ {
+  "vi": "Cái mũi của bé đâu nhỉ?",
+  "en": "Where are the nose?"
+ },
+ {
+  "vi": "cái miệng",
+  "en": "mouth"
+ },
+ {
+  "vi": "Cái miệng của bé đâu nhỉ?",
+  "en": "Where are the mouth?"
+ },
+ {
+  "vi": "đôi tai",
+  "en": "ears"
+ },
+ {
+  "vi": "Đôi tai của bé đâu nhỉ?",
+  "en": "Where are the ears?"
+ },
+ {
+  "vi": "đôi bàn tay",
+  "en": "hands"
+ },
+ {
+  "vi": "Đôi bàn tay của bé đâu nhỉ?",
+  "en": "Where are the hands?"
+ },
+ {
+  "vi": "đôi bàn chân",
+  "en": "feet"
+ },
+ {
+  "vi": "Đôi bàn chân của bé đâu nhỉ?",
+  "en": "Where are the feet?"
+ },
+ {
+  "vi": "to",
+  "en": "big"
+ },
+ {
+  "vi": "Cái nào to hơn?",
+  "en": "Which one is bigger?"
+ },
+ {
+  "vi": "nhỏ",
+  "en": "small"
+ },
+ {
+  "vi": "Cái nào nhỏ hơn?",
+  "en": "Which one is smaller?"
+ },
+ {
+  "vi": "dài",
+  "en": "long"
+ },
+ {
+  "vi": "Cái nào dài hơn?",
+  "en": "Which one is longer?"
+ },
+ {
+  "vi": "ngắn",
+  "en": "short"
+ },
+ {
+  "vi": "Cái nào ngắn hơn?",
+  "en": "Which one is shorter?"
+ },
+ {
+  "vi": "nhiều",
+  "en": "more"
+ },
+ {
+  "vi": "Bên nào nhiều hơn?",
+  "en": "Which one is more?"
+ },
+ {
+  "vi": "ít",
+  "en": "less"
+ },
+ {
+  "vi": "Bên nào ít hơn?",
+  "en": "Which one is less?"
+ },
+ {
+  "vi": "Quả bóng ở trên",
+  "en": "The ball is on"
+ },
+ {
+  "vi": "Quả bóng nào ở trên?",
+  "en": "Which ball is on?"
+ },
+ {
+  "vi": "Quả bóng ở dưới",
+  "en": "The ball is under"
+ },
+ {
+  "vi": "Quả bóng nào ở dưới?",
+  "en": "Which ball is under?"
+ },
+ {
+  "vi": "Quả bóng ở trong",
+  "en": "The ball is in"
+ },
+ {
+  "vi": "Quả bóng nào ở trong?",
+  "en": "Which ball is in?"
+ },
+ {
+  "vi": "Quả bóng ở bên cạnh",
+  "en": "The ball is next to"
+ },
+ {
+  "vi": "Quả bóng nào ở bên cạnh?",
+  "en": "Which ball is next to?"
+ },
+ {
+  "vi": "Hình nào giống hình này?",
+  "en": "Which one is the same?"
+ },
+ {
+  "vi": "Rửa tay",
+  "en": "Wash hands"
+ },
+ {
+  "vi": "Rửa tay: việc nào trước?",
+  "en": "Wash hands: what comes first?"
+ },
+ {
+  "vi": "Làm ướt tay",
+  "en": "Wet your hands"
+ },
+ {
+  "vi": "Xoa xà phòng",
+  "en": "Rub with soap"
+ },
+ {
+  "vi": "Lau khô tay",
+  "en": "Dry your hands"
+ },
+ {
+  "vi": "Đánh răng",
+  "en": "Brush teeth"
+ },
+ {
+  "vi": "Đánh răng: việc nào trước?",
+  "en": "Brush teeth: what comes first?"
+ },
+ {
+  "vi": "Lấy bàn chải",
+  "en": "Get the toothbrush"
+ },
+ {
+  "vi": "Chải răng",
+  "en": "Brush your teeth"
+ },
+ {
+  "vi": "Súc miệng",
+  "en": "Rinse your mouth"
+ },
+ {
+  "vi": "Đi giày",
+  "en": "Put on shoes"
+ },
+ {
+  "vi": "Đi giày: việc nào trước?",
+  "en": "Put on shoes: what comes first?"
+ },
+ {
+  "vi": "Lấy giày",
+  "en": "Get your shoes"
+ },
+ {
+  "vi": "Xỏ chân vào",
+  "en": "Put your feet in"
+ },
+ {
+  "vi": "Dán lại",
+  "en": "Fasten them"
+ },
+ {
+  "vi": "Trời nắng",
+  "en": "Sunny"
+ },
+ {
+  "vi": "Trời nhiều mây",
+  "en": "Cloudy"
+ },
+ {
+  "vi": "Trời mưa",
+  "en": "Rainy"
+ },
+ {
+  "vi": "Ban đêm",
+  "en": "Night"
+ },
+ {
+  "vi": "Trời tuyết",
+  "en": "Snowy"
+ },
+ {
+  "vi": "Chạm từng vật để đếm nhé",
+  "en": "Tap each one to count"
+ },
+ {
+  "vi": "Chạm vào cơ thể của bé nhé",
+  "en": "Tap the body parts"
+ },
+ {
+  "vi": "Tìm hai hình giống nhau",
+  "en": "Find two that are the same"
+ },
+ {
+  "vi": "Ghép các mảnh vào đúng chỗ nhé",
+  "en": "Put the pieces in place"
+ },
+ {
+  "vi": "Chạm để vỡ bong bóng",
+  "en": "Pop the bubbles"
+ },
+ {
+  "vi": "Chọn màu rồi chạm để tô",
+  "en": "Pick a color and tap to paint"
+ },
+ {
+  "vi": "Chạm để đổi thời tiết",
+  "en": "Change the weather"
+ },
+ {
+  "vi": "Chạm vào phím đàn nhé",
+  "en": "Tap the keys"
+ },
+ {
+  "vi": "Chạm để học so sánh",
+  "en": "Tap to compare"
+ },
+ {
+  "vi": "Quả bóng ở đâu nhỉ?",
+  "en": "Where is the ball?"
+ },
+ {
+  "vi": "Chạm để xem thời tiết",
+  "en": "Tap the weather"
+ }
+]

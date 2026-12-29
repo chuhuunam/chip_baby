@@ -11,7 +11,7 @@ import { Done } from '../components/Done';
 import { finished } from '../lib/progress';
 
 interface Part { key: string; vi: string; en: string; emoji: string }
-const PARTS: Part[] = [
+export const PARTS: Part[] = [
   { key: 'eyes', vi: 'đôi mắt', en: 'eyes', emoji: '👀' }, { key: 'nose', vi: 'cái mũi', en: 'nose', emoji: '👃' }, { key: 'mouth', vi: 'cái miệng', en: 'mouth', emoji: '👄' },
   { key: 'ears', vi: 'đôi tai', en: 'ears', emoji: '👂' }, { key: 'hands', vi: 'đôi bàn tay', en: 'hands', emoji: '🖐️' }, { key: 'feet', vi: 'đôi bàn chân', en: 'feet', emoji: '🦶' }
 ];

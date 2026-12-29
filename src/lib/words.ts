@@ -5,7 +5,7 @@ export const NUM_VI = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 
 export const NUM_EN = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
 export const num = (n: number): Line => ({ key: `n${n}`, vi: NUM_VI[n], en: NUM_EN[n] });
 
-const PRAISE: Line[] = [
+export const PRAISE: Line[] = [
   { key: 'praise1', vi: 'Giỏi quá!', en: 'Great job!' }, { key: 'praise2', vi: 'Tuyệt vời!', en: 'Wonderful!' },
   { key: 'praise3', vi: 'Con giỏi lắm!', en: 'Well done!' }, { key: 'praise4', vi: 'Hay quá!', en: 'Awesome!' }
 ];

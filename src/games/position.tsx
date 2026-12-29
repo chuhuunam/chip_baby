@@ -5,7 +5,7 @@ import { Quiz, type Round } from '../components/Quiz';
 import { pick, shuffle } from '../lib/fx';
 
 interface Pos { key: string; vi: string; en: string }
-const POS: Pos[] = [{ key: 'on', vi: 'ở trên', en: 'on' }, { key: 'under', vi: 'ở dưới', en: 'under' }, { key: 'in', vi: 'ở trong', en: 'in' }, { key: 'beside', vi: 'ở bên cạnh', en: 'next to' }];
+export const POS: Pos[] = [{ key: 'on', vi: 'ở trên', en: 'on' }, { key: 'under', vi: 'ở dưới', en: 'under' }, { key: 'in', vi: 'ở trong', en: 'in' }, { key: 'beside', vi: 'ở bên cạnh', en: 'next to' }];
 
 /** Ball and a table/box drawn with CSS so each preposition reads clearly. */
 function Scene({ pos, s = 1 }: { pos: string; s?: number }) {

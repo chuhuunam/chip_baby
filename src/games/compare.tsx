@@ -6,7 +6,7 @@ import { rnd, shuffle } from '../lib/fx';
 
 const E = ['🐘', '🍎', '🐶', '🚗', '🐟', '⭐', '🎈', '🐱'];
 interface Concept { key: string; vi: string; en: string; opp: string; kind: 'size' | 'len' | 'amt' }
-const C: Concept[] = [
+export const C: Concept[] = [
   { key: 'big', vi: 'to', en: 'big', opp: 'small', kind: 'size' }, { key: 'small', vi: 'nhỏ', en: 'small', opp: 'big', kind: 'size' },
   { key: 'long', vi: 'dài', en: 'long', opp: 'short', kind: 'len' }, { key: 'short', vi: 'ngắn', en: 'short', opp: 'long', kind: 'len' },
   { key: 'more', vi: 'nhiều', en: 'more', opp: 'less', kind: 'amt' }, { key: 'less', vi: 'ít', en: 'less', opp: 'more', kind: 'amt' }

@@ -6,7 +6,7 @@ import { GameFrame } from '../components/GameFrame';
 import { sfx } from '../lib/sfx';
 import { speak, type Line } from '../lib/voice';
 
-const W: (Line & { id: string; emoji: string; sky: string; ground: string })[] = [
+export const W: (Line & { id: string; emoji: string; sky: string; ground: string })[] = [
   { id: 'sunny', key: 'w_sunny', vi: 'Trời nắng', en: 'Sunny', emoji: '☀️', sky: 'linear-gradient(#6fc3ff,#bfe8ff)', ground: '#6ed186' },
   { id: 'cloudy', key: 'w_cloudy', vi: 'Trời nhiều mây', en: 'Cloudy', emoji: '☁️', sky: 'linear-gradient(#a9bccf,#d5dfe9)', ground: '#79c58a' },
   { id: 'rainy', key: 'w_rainy', vi: 'Trời mưa', en: 'Rainy', emoji: '🌧️', sky: 'linear-gradient(#7d8fa8,#aab9cc)', ground: '#5eb376' },

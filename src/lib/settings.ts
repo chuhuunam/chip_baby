@@ -12,7 +12,7 @@ export interface Settings {
 }
 
 const KEY = 'chipbaby.settings.v1';
-const defaults: Settings = { lang: 'both', voice: true, sfx: true, music: false, volume: 1, difficulty: 'auto', countMax: 10 };
+const defaults: Settings = { lang: 'both', voice: true, sfx: true, music: true, volume: 1, difficulty: 'auto', countMax: 10 };
 
 function load(): Settings {
   try {
@@ -31,6 +31,7 @@ export function setSettings(patch: Partial<Settings>) {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage full or blocked */ }
   subs.forEach((f) => f());
 }
+export function subscribeSettings(f: () => void) { subs.add(f); return () => subs.delete(f); }
 export function useSettings(): Settings {
   return useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, getSettings);
 }
