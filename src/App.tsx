@@ -7,6 +7,7 @@ import { GameHost } from './screens/GameHost';
 import { ParentGate } from './screens/ParentGate';
 import { SettingsScreen } from './screens/Settings';
 import { stopVoice } from './lib/voice';
+import { setMusicInGame } from './lib/music';
 import type { AreaId, Mode } from './data/games';
 
 export type Route =
@@ -39,6 +40,7 @@ export function App() {
     back: () => { stopVoice(); setStack((s) => (s.length > 1 ? s.slice(0, -1) : s)); },
     home: () => { stopVoice(); setStack([{ name: 'home' }]); }
   };
+  useEffect(() => { setMusicInGame(route.name === 'game'); }, [route.name]);
   useEffect(() => {
     const stop = () => document.hidden && stopVoice();
     document.addEventListener('visibilitychange', stop);

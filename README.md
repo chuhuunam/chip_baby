@@ -29,4 +29,4 @@ Build command `npm run build`, output directory `dist`.
 - Mọi câu app đọc nằm trong `scripts/lines.json` (tạo bằng `npm run voice:lines`).
 - Tạo giọng: `pip install piper-tts`, rồi `npm run voice:make` (cần ffmpeg). Ra `public/audio/vi/*.mp3` và `public/audio/en/*.mp3`; tên file là mã băm của câu, trùng với `voiceId()` trong `src/lib/voice.ts`. Chưa có file nào thì app tự dùng giọng trình duyệt.
 - Nhớ đọc giấy phép của từng giọng Piper (MODEL_CARD) trước khi phát hành.
-- Nhạc nền: `public/audio/bgm.mp3` là bài ru tự soạn (miễn phí bản quyền), sinh lại bằng `npm run music:make`. Bật/tắt ở Cài đặt.
+- Nhạc nền: `public/audio/bgm.mp3` là bài ru tự soạn (miễn phí bản quyền), sinh lại bằng `npm run music:make`. Chỉ phát ở màn chính, danh sách, chọn chế độ và cài đặt; tắt hẳn trong màn chơi. Bật/tắt ở Cài đặt.
