@@ -30,3 +30,5 @@ Build command `npm run build`, output directory `dist`.
 - Tạo giọng: `pip install piper-tts`, rồi `npm run voice:make` (cần ffmpeg). Ra `public/audio/vi/*.mp3` và `public/audio/en/*.mp3`; tên file là mã băm của câu, trùng với `voiceId()` trong `src/lib/voice.ts`. Chưa có file nào thì app tự dùng giọng trình duyệt.
 - Nhớ đọc giấy phép của từng giọng Piper (MODEL_CARD) trước khi phát hành.
 - Nhạc nền: `public/audio/bgm.mp3` là bài ru tự soạn (miễn phí bản quyền), sinh lại bằng `npm run music:make`. Chỉ phát ở màn chính, danh sách, chọn chế độ và cài đặt; tắt hẳn trong màn chơi. Bật/tắt ở Cài đặt.
+
+Lưu ý giọng Việt: Piper đọc từ một âm tiết đứng riêng (bốn, cá, gà...) rất cụt và khó nghe. `scripts/make-voice.py` (hàm `spoken_vi`) đọc chúng trong một câu ngắn như "Đây là số bốn", "Đây là con cá" nhưng vẫn đặt tên file theo từ gốc. Đã đo bằng nhận dạng giọng nói: số 0–10 nhận ra 10/10.

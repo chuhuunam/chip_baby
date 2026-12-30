@@ -22,10 +22,24 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 VOICES = {"vi": "vi_VN-vais1000-medium", "en": "en_US-amy-medium"}
 VOICE_DIR = ROOT / "scripts" / "voices"
 SLOW = "1.15"
-# Vietnamese number words are rendered by the model in ~0.2 s when spoken alone (clipped, hard to hear).
-# We say them after a carrier word, drop the carrier and slow them down.
+# Vietnamese one-syllable words spoken alone come out clipped and unclear (the model renders them in ~0.2 s).
+# We never synthesize them alone: they are spoken inside a short natural phrase (measured clearer with speech recognition).
 NUM_VI = ["không", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "mười một", "mười hai", "mười ba", "mười bốn",
-          "mười lăm", "mười sáu", "mười bảy", "mười tám", "mười chín", "hai mươi"]  # >1 = slower, clearer for toddlers
+          "mười lăm", "mười sáu", "mười bảy", "mười tám", "mười chín", "hai mươi"]
+ANIMALS = ["chó", "mèo", "gà", "vịt", "bò", "lợn", "voi", "sư tử", "ếch", "cá"]
+FEELINGS = ["vui", "buồn", "giận", "sợ", "buồn ngủ", "ngạc nhiên"]
+SHAPES = ["tròn", "vuông", "tam giác", "chữ nhật", "ngôi sao", "trái tim"]
+ADJ = {"to": "Cái này to", "nhỏ": "Cái này nhỏ", "dài": "Cái này dài", "ngắn": "Cái này ngắn", "nhiều": "Bên này nhiều", "ít": "Bên này ít"}
+
+
+def spoken_vi(text: str) -> str:
+    """What the voice actually says for a Vietnamese on-screen text (the file name still uses the on-screen text)."""
+    if text in NUM_VI: return f"Đây là số {text}."
+    if text in ANIMALS: return f"Đây là con {text}."
+    if text in FEELINGS: return f"Bé đang cảm thấy {text}."
+    if text in SHAPES: return f"Đây là hình {text}." if text != "ngôi sao" and text != "trái tim" else f"Đây là {text}."
+    if text in ADJ: return ADJ[text] + "."
+    return text
 
 
 def fnv(text: str) -> str:
@@ -43,32 +57,17 @@ def ensure_voice(name: str) -> pathlib.Path:
     return model
 
 
-def is_short_vi(text: str) -> bool:
-    """One or two plain words (numbers, animal names, feelings...): the model clips these, so use the carrier trick."""
-    return text in NUM_VI or (len(text.split()) <= 2 and not any(c in text for c in "?!.,:"))
-
-
-def synth_number_vi(model: pathlib.Path, text: str, mp3: pathlib.Path):
-    raw, wav = mp3.with_suffix(".raw.wav"), mp3.with_suffix(".wav")
-    subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(raw), "--length-scale", "2.0", "--sentence-silence", "0.5"],
-                   input=f"Số. {text.capitalize()}.".encode("utf-8"), check=True)
-    log = subprocess.run(["ffmpeg", "-i", str(raw), "-af", "silencedetect=n=-35dB:d=0.15", "-f", "null", "-"], capture_output=True, text=True).stderr
-    ends = [float(l.split("silence_end:")[1].split()[0]) for l in log.splitlines() if "silence_end:" in l]
-    start = max(0.0, ends[0] - 0.03) if ends else 0.0
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start}", "-i", str(raw), "-af", "adelay=150|150,apad=pad_dur=0.2,loudnorm=I=-18", str(wav)], check=True)
-    raw.unlink()
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-ar", "22050", "-b:a", "56k", str(mp3)], check=True)
-    wav.unlink()
-
-
 def synth(model: pathlib.Path, text: str, mp3: pathlib.Path):
-    if is_short_vi(text) and "vi_VN" in model.name and os.environ.get("VOICE_ENGINE") != "test":
-        return synth_number_vi(model, text, mp3)
+    slow = SLOW
+    if "vi_VN" in model.name:
+        phrase = spoken_vi(text)
+        if phrase != text: slow = "1.3"
+        text = phrase
     wav = mp3.with_suffix(".wav")
     if os.environ.get("VOICE_ENGINE") == "test":  # pipeline check without a voice model
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=0.3", str(wav)], check=True)
     else:
-        subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(wav), "--length-scale", SLOW], input=text.encode("utf-8"), check=True)
+        subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(wav), "--length-scale", slow], input=text.encode("utf-8"), check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-ar", "22050", "-b:a", "56k", str(mp3)], check=True)
     wav.unlink()
 
