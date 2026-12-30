@@ -43,6 +43,11 @@ def ensure_voice(name: str) -> pathlib.Path:
     return model
 
 
+def is_short_vi(text: str) -> bool:
+    """One or two plain words (numbers, animal names, feelings...): the model clips these, so use the carrier trick."""
+    return text in NUM_VI or (len(text.split()) <= 2 and not any(c in text for c in "?!.,:"))
+
+
 def synth_number_vi(model: pathlib.Path, text: str, mp3: pathlib.Path):
     raw, wav = mp3.with_suffix(".raw.wav"), mp3.with_suffix(".wav")
     subprocess.run([sys.executable, "-m", "piper", "-m", str(model), "-f", str(raw), "--length-scale", "2.0", "--sentence-silence", "0.5"],
@@ -57,7 +62,7 @@ def synth_number_vi(model: pathlib.Path, text: str, mp3: pathlib.Path):
 
 
 def synth(model: pathlib.Path, text: str, mp3: pathlib.Path):
-    if text in NUM_VI and "vi_VN" in model.name and os.environ.get("VOICE_ENGINE") != "test":
+    if is_short_vi(text) and "vi_VN" in model.name and os.environ.get("VOICE_ENGINE") != "test":
         return synth_number_vi(model, text, mp3)
     wav = mp3.with_suffix(".wav")
     if os.environ.get("VOICE_ENGINE") == "test":  # pipeline check without a voice model
